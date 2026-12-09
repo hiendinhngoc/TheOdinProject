@@ -21,7 +21,7 @@ ActiveRecord::Schema.define(version: 20150618142940) do
     t.string   "image_file_name"
     t.string   "image_content_type"
     t.integer  "image_file_size"
-    t.date     "image_updated_at"
+    t.datetime "image_updated_at"
   end
 
   create_table "comments", force: :cascade do |t|
